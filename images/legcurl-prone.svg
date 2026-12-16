@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="t d">
+<title id="t">Сгибание ног лёжа на животе</title><desc id="d">Схематичная боковая иллюстрация тренажёра для сгибания ног лёжа: корпус лежит на подушке, колени сгибаются, пятки движутся к ягодицам.</desc>
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fffdf8"/><stop offset="1" stop-color="#eee8dc"/></linearGradient><marker id="arr" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6" fill="none" stroke="#c44b3e" stroke-width="1.5"/></marker></defs>
+<rect width="800" height="500" rx="22" fill="url(#bg)"/>
+<text x="34" y="42" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#354052">СГИБАНИЕ НОГ ЛЁЖА НА ЖИВОТЕ</text>
+<!-- machine -->
+<path d="M105 360H680M150 360L190 410M610 360L650 410M190 410H650" fill="none" stroke="#647080" stroke-width="14" stroke-linecap="round"/>
+<path d="M185 300L225 220L540 220L590 300" fill="none" stroke="#778596" stroke-width="18" stroke-linejoin="round"/>
+<rect x="205" y="188" width="350" height="38" rx="16" fill="#3e4b5b"/>
+<rect x="188" y="180" width="125" height="52" rx="18" fill="#536274"/>
+<!-- body face down -->
+<circle cx="252" cy="156" r="31" fill="#d6a783" stroke="#354052" stroke-width="5"/>
+<path d="M280 164Q350 145 450 174L510 205L475 237L300 218Q265 202 280 164Z" fill="#4c7188" stroke="#354052" stroke-width="6"/>
+<path d="M300 210L270 268L210 286" fill="none" stroke="#d6a783" stroke-width="24" stroke-linecap="round"/>
+<path d="M300 211L280 274" fill="none" stroke="#354052" stroke-width="5"/>
+<!-- legs starting and bent -->
+<path d="M470 202L560 238L645 238" fill="none" stroke="#d6a783" stroke-width="25" stroke-linecap="round"/>
+<path d="M470 202L560 238L645 238" fill="none" stroke="#354052" stroke-width="5" stroke-linecap="round"/>
+<path d="M470 202L560 238L610 155" fill="none" stroke="#c44b3e" stroke-width="19" stroke-linecap="round" stroke-dasharray="11 8" opacity=".95"/>
+<path d="M610 155L623 137" fill="none" stroke="#354052" stroke-width="5" stroke-linecap="round"/>
+<!-- roller -->
+<rect x="625" y="220" width="28" height="68" rx="13" fill="#c44b3e" stroke="#354052" stroke-width="5" transform="rotate(-8 639 254)"/>
+<path d="M625 210Q680 180 670 130" fill="none" stroke="#c44b3e" stroke-width="6" marker-end="url(#arr)"/>
+<text x="510" y="95" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#a63c32">Пятки к ягодицам</text>
+<text x="45" y="455" font-family="Arial,sans-serif" font-size="16" fill="#586577">Таз остаётся прижатым к подушке · движение происходит в коленях</text>
+</svg>

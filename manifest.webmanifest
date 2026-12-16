@@ -1,11 +1,11 @@
 {
-  "name": "IRON LOG 3.4 — Тренировки и техника",
-  "short_name": "IRON LOG 3.4",
+  "name": "IRON LOG 5.0 — Тренировки и техника",
+  "short_name": "IRON LOG 5.0",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#0b1220",
   "theme_color": "#101827",
-  "description": "Дневник тренировок и офлайн-библиотека техники",
+  "description": "Дневник силовых тренировок, динамическая двойная прогрессия и техника упражнений",
   "icons": [
     {
       "src": "icon.svg",

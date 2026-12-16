@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="t d">
+<title id="t">Подъём прямых ног в упоре на локтях</title><desc id="d">Схема упражнения в captain's chair: предплечья на упорах, спина у опоры, прямые ноги поднимаются вперёд до комфортной высоты без раскачивания.</desc>
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fffdf8"/><stop offset="1" stop-color="#eee8dc"/></linearGradient><marker id="arr" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6" fill="none" stroke="#c44b3e" stroke-width="1.5"/></marker></defs>
+<rect width="800" height="500" rx="22" fill="url(#bg)"/>
+<text x="34" y="42" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#354052">ПОДЪЁМ ПРЯМЫХ НОГ В УПОРЕ НА ЛОКТЯХ</text>
+<!-- captain chair frame -->
+<path d="M220 90V430M220 105H570V430M180 430H610M260 430V180M530 430V180" fill="none" stroke="#667587" stroke-width="16" stroke-linecap="round"/>
+<rect x="205" y="165" width="45" height="125" rx="18" fill="#3e4b5b"/>
+<rect x="540" y="165" width="45" height="125" rx="18" fill="#3e4b5b"/>
+<rect x="240" y="135" width="310" height="28" rx="12" fill="#8b98a6"/>
+<!-- torso supported -->
+<circle cx="360" cy="115" r="28" fill="#d6a783" stroke="#354052" stroke-width="5"/>
+<path d="M355 145L385 240L455 255L480 205L420 145Z" fill="#4c7188" stroke="#354052" stroke-width="6"/>
+<!-- forearms on pads -->
+<path d="M350 165L300 185L250 185M420 170L470 185L540 185" fill="none" stroke="#d6a783" stroke-width="22" stroke-linecap="round"/>
+<!-- pelvis and straight legs -->
+<path d="M450 245L500 270" stroke="#d6a783" stroke-width="28" stroke-linecap="round"/>
+<path d="M500 270L640 270" stroke="#d6a783" stroke-width="24" stroke-linecap="round"/>
+<path d="M500 270L640 270" stroke="#354052" stroke-width="5" stroke-linecap="round"/>
+<path d="M500 270L620 340" stroke="#c44b3e" stroke-width="19" stroke-linecap="round" stroke-dasharray="10 8"/>
+<path d="M620 340L660 340" stroke="#c44b3e" stroke-width="15" stroke-linecap="round" stroke-dasharray="8 7"/>
+<path d="M565 365Q625 400 675 355" fill="none" stroke="#c44b3e" stroke-width="6" marker-end="url(#arr)"/>
+<text x="520" y="115" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#a63c32">Ноги прямые</text>
+<text x="45" y="470" font-family="Arial,sans-serif" font-size="16" fill="#586577">Спина у опоры · плечи опущены · без раскачивания</text>
+</svg>
